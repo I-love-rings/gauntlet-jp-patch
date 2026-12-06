@@ -1,0 +1,5 @@
+# 生成物（tools/gen_font.py と go build で作られる）
+data/jp_alpha.zlib
+data/jp_glyphs.bin
+*.exe
+*.zip
