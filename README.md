@@ -36,7 +36,7 @@ Steam の「整合性を確認」やアップデートで英語に戻った場�
 手元でビルドする場合（Python 3 + numpy / scipy / pillow、Go 1.21 以降、Noto Serif CJK JP SemiBold が必要）:
 
 ```
-python tools/gen_font.py NotoSerifCJK-SemiBold.ttc data/charset.txt data
+python tools/gen_font.py NotoSerifCJK-SemiBold.ttc data/charset_extra.txt data
 GOOS=windows GOARCH=amd64 go build -trimpath -ldflags "-s -w" -o GauntletJP.exe .
 ```
 
@@ -44,9 +44,9 @@ GOOS=windows GOARCH=amd64 go build -trimpath -ldflags "-s -w" -o GauntletJP.exe 
 |---|---|
 | `main.go` | パッチャー本体（Bitsquid バンドルの展開・再構築、フォント・テキストの書き換え） |
 | `tools/gen_font.py` | 日本語グリフの SDF アトラス生成（`data/jp_alpha.zlib`, `data/jp_glyphs.bin` を出力） |
-| `data/charset.txt` | 追加する文字の一覧（JIS 第 1 水準漢字・かな・記号など 3,347 字） |
+| `data/charset_extra.txt` | JIS 第 1 水準以外で追加する文字（訳文で使われる第 2 水準漢字など）。JIS 第 1 水準漢字・かな・記号は gen_font.py 内で生成（計 3,347 字） |
 | `data/missing_ja.json` | 未訳だった 28 件の補訳 |
-| `package/` | 配布 zip に同梱する README とライセンス |
+| `package/README.txt` | 配布 zip に同梱する説明書 |
 
 ## 注意
 
