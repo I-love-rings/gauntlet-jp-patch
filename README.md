@@ -1,6 +1,6 @@
 # Gauntlet Slayer Edition 日本語化パッチ
 
-[Gauntlet™ Slayer Edition](https://store.steampowered.com/app/258970/Gauntlet_Slayer_Edition/)（Steam版）のメニュー・アイテム名・説明・会話などを日本語で表示できるようにする非公式パッチです。
+PC 版「[Gauntlet™ Slayer Edition](https://store.steampowered.com/app/258970/Gauntlet_Slayer_Edition/)」（Steam 版）のメニュー・アイテム名・説明・会話などを日本語で表示できるようにする非公式パッチです。
 
 ## 使い方
 
