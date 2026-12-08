@@ -1,6 +1,8 @@
 Gauntlet Slayer Edition 日本語化パッチ
 =====================================
 
+PC 版「Gauntlet Slayer Edition」（Steam 版）を日本語で表示する非公式パッチです。
+
 ■ 使い方
   GauntletJP.exe をダブルクリックするだけです。
   Steam のインストール先は自動で探します。
